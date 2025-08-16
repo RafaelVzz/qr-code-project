@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(212, 45%, 89%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: "Outfit", sans-serif;
+}
+
+div.contenedor{
+    background-color: white;
+    border-radius: 15px;
+    padding: 16px;
+    max-width: 275px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+div.contenedor img{
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.titulo{
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+    color: hsl(218, 44%, 22%);
+}
+
+.descripcion{
+    font-size: 0.9375rem;
+    color: hsl(216, 15%, 48%);
+    margin-bottom: 20px;
+}
+
+/* Código que usé para replicar la tarjeta, estuvo cerca, pero creo que el enfoque era el equivocado*/
+
+/* html{
+    min-height: fit-content;
+}
+
+*{
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+
+body{
+    background-color: hsl(212, 45%, 89%)
+}
+
+div.contenedor{
+    max-height: fit-content;
+    max-width: fit-content;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 25px;
+    transform: scale(0.6);
+    transform-origin: center;
+}
+
+div.contenedor img{
+    padding: 20px;
+    border-radius: 45px;
+}
+
+div.contenedor p{
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#parrafo1{
+    text-align: center;
+    font-weight: bold;
+    font-size: 2.5em;
+}
+
+#parrafo2{
+    text-align: center;
+    font-size: 1.5em;
+    padding-bottom: 30px;
+} */
+
+
+
+
+
+
